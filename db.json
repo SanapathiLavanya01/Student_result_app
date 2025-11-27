@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Sanapathi Lavanya",
+      "section": "CB",
+      "marks": 92,
+      "grade": "A"
+    },
+    {
+      "id": 2,
+      "name": "Akitha",
+      "section": "CA",
+      "marks": 88,
+      "grade": "A"
+    },
+    {
+      "id": 3,
+      "name": "Rohit",
+      "section": "CB",
+      "marks": 73,
+      "grade": "B"
+    }
+  ]
+}
